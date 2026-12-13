@@ -1,9 +1,9 @@
 # TP — Déploiement du routage statique (3 routeurs)
 
-Réseaux — Routage statique, simulé sous **GNS3** (routeurs Cisco + PC VPCS) et analysé avec **Wireshark**.
-Auteur : **[Nom Prénom à compléter]** · Date : 8 décembre 2026
+Réseaux — Routage statique, simulé sous **GNS3** et analysé avec **Wireshark**.
+Auteur : ** ABDOU SAMBA GUEYE** ·
 
-Ce dépôt contient la configuration complète, les captures d'écran et le compte rendu d'un TP où trois LAN (DSTI, DGAE, DGO) sont reliés par trois routeurs en triangle, **uniquement avec des routes statiques**.
+Ce dépôt contient la configuration complète, les captures d'écran et le compte rendu d'un TP où trois LAN (DSTI, DGAE, DGO) sont reliés par trois routeurs en triangle,
 
 ## Topologie
 
@@ -79,10 +79,5 @@ Les configurations complètes (interfaces + routes) sont dans [`configs/`](confi
 
 ## Compte rendu
 
-Le compte rendu (configuration, vérifications, analyse des trames, types de routage statique, cas d'usage, avantages et inconvénients) est dans [`compte-rendu/CR_TP_Routage_statique.pdf`](compte-rendu/CR_TP_Routage_statique.pdf).
+Le compte rendu (configuration, vérifications, analyse des trames, types de routage statique, cas d'usage, avantages et inconvénients) est dans [`CR_TP_Routage_statique.pdf`](CR_TP_Routage_statique.pdf).
 
-## Reproduire
-
-1. Dans GNS3, monter la topologie (3 routeurs Cisco avec une interface FastEthernet et deux interfaces série, 3 commutateurs, 6 VPCS) et câbler comme sur la figure 1.
-2. Coller le contenu de `configs/R-DSTI.cfg`, `R-DGAE.cfg` et `R-DGO.cfg` dans la console de chaque routeur, puis `PC-VPCS.txt` sur les PC.
-3. Vérifier : `show ip route`, puis `ping` entre PC de LAN différents.
