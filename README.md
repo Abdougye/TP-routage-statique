@@ -1,6 +1,7 @@
 # TP — Déploiement du routage statique (3 routeurs)
 
 Réseaux — Routage statique, simulé sous **GNS3** et analysé avec **Wireshark**.
+
 Auteur : ** ABDOU SAMBA GUEYE** ·
 
 Ce dépôt contient la configuration complète, les captures d'écran et le compte rendu d'un TP où trois LAN (DSTI, DGAE, DGO) sont reliés par trois routeurs en triangle,
@@ -29,7 +30,7 @@ flowchart LR
   A ---|"196.1.95.232/30"| C
 ```
 
-<p align="center"><img src="captures/fig01_topologie.png" width="640" alt="Figure 1"><br><em>Figure 1 — Topologie GNS3 : trois routeurs en triangle, trois commutateurs, six PC.</em></p>
+<p align="center"><img src="captures/Capture d'écran 2026-12-14 145146.png" width="640" alt="Figure 1"><br><em>Figure 1 — Topologie GNS3 : trois routeurs en triangle, trois commutateurs, six PC.</em></p>
 
 ### Plan d'adressage
 
